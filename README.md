@@ -1,24 +1,20 @@
 # Code.Studio
 
-A responsive one-page freelance development studio website.
+A responsive freelance digital studio website for Code.Studio.
 
 ## Files
-- `index.html` — page structure and content
-- `style.css` — responsive dark theme and layouts
-- `script.js` — mobile navigation and dynamic footer year
-- `assets/favicon.svg` — site icon
-
-## Run locally
-Open `index.html` in a browser. No build tools or dependencies are required.
+- `index.html` — page structure and copy
+- `style.css` — dark purple/blue visual system and responsive styles
+- `script.js` — mobile navigation, current year and inquiry form validation/confirmation
+- `favicon.svg` — root-level browser icon
 
 ## Publish with GitHub Pages
-1. Upload all files and the `assets` folder to the root of your `Code.Studio` repository.
-2. Commit the files to the `main` branch.
+1. Upload all files in this folder to the root of `mrchandrut-coder/Code.Studio`.
+2. Commit to the `main` branch.
 3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then save.
-
-The site uses Google Fonts when an internet connection is available and falls back to system fonts otherwise.
+4. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
 
 ## Before launch
-Review the project descriptions and replace any sample project details that do not match the final work you want to showcase. The contact email is currently set to `mrchandru.t@gmail.com`.
+- Replace each project link's `href="#contact"` in `index.html` with the real Live Demo or Case Study URL when available.
+- Replace the headshot placeholder inside `.headshot-frame` with your own image.
+- The inquiry form currently validates in the browser and displays a confirmation state only. It does **not** transmit or store enquiries. Connect a form endpoint (such as Formspree) or a backend before relying on it to receive client submissions.
